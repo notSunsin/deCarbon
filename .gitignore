@@ -1,0 +1,21 @@
+references/
+dist/
+node_modules/
+
+qa-output/
+
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+src/data/mapbox.local.json

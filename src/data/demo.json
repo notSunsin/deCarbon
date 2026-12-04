@@ -1,0 +1,62 @@
+[
+  {
+    "id": "demo-electric",
+    "category": "electricity",
+    "label": "Listrik simulasi",
+    "value": 0.8,
+    "unit": "kWh",
+    "gasBasis": "CO2e",
+    "geography": "Simulasi",
+    "year": null,
+    "verified": false,
+    "demo": true,
+    "sourceTitle": "Fixture sintetis DeCarbone",
+    "scope": "Latihan perhitungan",
+    "assumptions": []
+  },
+  {
+    "id": "demo-passenger",
+    "category": "transport",
+    "label": "Angkutan bersama simulasi",
+    "value": 0.1,
+    "unit": "passenger-km",
+    "gasBasis": "CO2e",
+    "geography": "Simulasi",
+    "year": null,
+    "verified": false,
+    "demo": true,
+    "sourceTitle": "Fixture sintetis DeCarbone",
+    "scope": "Latihan perhitungan",
+    "assumptions": []
+  },
+  {
+    "id": "demo-vehicle",
+    "category": "transport",
+    "label": "Kendaraan pribadi simulasi",
+    "value": 0.1,
+    "unit": "vehicle-km",
+    "gasBasis": "CO2e",
+    "geography": "Simulasi",
+    "year": null,
+    "verified": false,
+    "demo": true,
+    "sourceTitle": "Fixture sintetis DeCarbone",
+    "scope": "Latihan perhitungan",
+    "assumptions": []
+  },
+  {
+    "id": "demo-food",
+    "category": "food",
+    "label": "Pangan simulasi",
+    "value": 2,
+    "unit": "kg",
+    "gasBasis": "CO2e",
+    "geography": "Simulasi",
+    "year": null,
+    "verified": false,
+    "demo": true,
+    "sourceTitle": "Fixture sintetis DeCarbone",
+    "scope": "Latihan perhitungan",
+    "assumptions": []
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "title": "Konsumsi listrik per kapita",
+  "unit": "kWh/kapita/tahun",
+  "sourceTitle": "Kementerian ESDM · Laporan Kinerja 2024 dan Infogatrik Maret 2026",
+  "sourceUrl": "https://gatrik.esdm.go.id/assets/uploads/buletin/files/11a80-preview-edisi-1_060526.pdf",
+  "description": "Realisasi konsumsi listrik Indonesia per penduduk, mencakup rumah tangga, bisnis, industri, dan sektor publik. Angka ini memberi konteks nasional dan tidak masuk ke hitungan pribadi.",
+  "geography": "Indonesia",
+  "sources": [
+    {
+      "years": "2020–2024",
+      "title": "Laporan Kinerja Kementerian ESDM 2024",
+      "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-kementerian-esdm-tahun-2024.pdf",
+      "page": "Gambar 31, baris Realisasi"
+    },
+    {
+      "years": "2025",
+      "title": "Buletin Infogatrik Maret 2026",
+      "url": "https://gatrik.esdm.go.id/assets/uploads/buletin/files/11a80-preview-edisi-1_060526.pdf",
+      "page": "Tajuk utama, hlm. 6–7"
+    }
+  ],
+  "points": [
+    {
+      "year": 2020,
+      "value": 1089,
+      "sourceUrl": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-kementerian-esdm-tahun-2024.pdf"
+    },
+    {
+      "year": 2021,
+      "value": 1123,
+      "sourceUrl": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-kementerian-esdm-tahun-2024.pdf"
+    },
+    {
+      "year": 2022,
+      "value": 1173,
+      "sourceUrl": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-kementerian-esdm-tahun-2024.pdf"
+    },
+    {
+      "year": 2023,
+      "value": 1337,
+      "sourceUrl": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-kementerian-esdm-tahun-2024.pdf"
+    },
+    {
+      "year": 2024,
+      "value": 1411,
+      "sourceUrl": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-kementerian-esdm-tahun-2024.pdf"
+    },
+    {
+      "year": 2025,
+      "value": 1584,
+      "sourceUrl": "https://gatrik.esdm.go.id/assets/uploads/buletin/files/11a80-preview-edisi-1_060526.pdf"
+    }
+  ],
+  "verified": true
+}

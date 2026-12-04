@@ -1,0 +1,136 @@
+{
+  "version": "Chrome/158.0.8127.37",
+  "mode": "dist",
+  "lab": {
+    "cls": 0.017942353023686776,
+    "lcp": 268,
+    "viewport": 1440,
+    "domReadyMs": 231.59999999403954
+  },
+  "results": [
+    {
+      "id": "navigation landmark",
+      "actual": true
+    },
+    {
+      "id": "reduced motion",
+      "actual": true
+    },
+    {
+      "id": "desktop tanpa overflow 1440",
+      "actual": true
+    },
+    {
+      "id": "hero CTA",
+      "actual": "#kalkulator"
+    },
+    {
+      "id": "timeline latest",
+      "actual": "TAHUN 2025"
+    },
+    {
+      "id": "timeline previous",
+      "actual": "TAHUN 2024"
+    },
+    {
+      "id": "timeline play then pause",
+      "actual": "TAHUN 2025"
+    },
+    {
+      "id": "carousel next",
+      "actual": "Transportasi"
+    },
+    {
+      "id": "carousel keyboard",
+      "actual": "Pangan"
+    },
+    {
+      "id": "globe rotated",
+      "actual": true
+    },
+    {
+      "id": "blank error",
+      "actual": true
+    },
+    {
+      "id": "back keeps journey",
+      "actual": "200"
+    },
+    {
+      "id": "review 3 categories",
+      "actual": 3
+    },
+    {
+      "id": "demo total",
+      "actual": "120,00"
+    },
+    {
+      "id": "demo simulation 25%",
+      "actual": true
+    },
+    {
+      "id": "retained electricity",
+      "actual": "100"
+    },
+    {
+      "id": "production multimode personal total",
+      "actual": "148,25"
+    },
+    {
+      "id": "production simulation",
+      "actual": true
+    },
+    {
+      "id": "separate gases",
+      "actual": [
+        "87,00",
+        "69,25"
+      ]
+    },
+    {
+      "id": "reset",
+      "actual": ""
+    },
+    {
+      "id": "all skipped",
+      "actual": true
+    },
+    {
+      "id": "no horizontal scroll 320",
+      "actual": true
+    },
+    {
+      "id": "no horizontal scroll 390",
+      "actual": true
+    },
+    {
+      "id": "no horizontal scroll 768",
+      "actual": true
+    },
+    {
+      "id": "mobile menu",
+      "actual": "true"
+    },
+    {
+      "id": "mobile menu closes",
+      "actual": "false"
+    },
+    {
+      "id": "missing source blocks estimate",
+      "actual": true
+    },
+    {
+      "id": "demo survives missing source",
+      "actual": "demo-electric"
+    },
+    {
+      "id": "SVG fallback globe",
+      "actual": true
+    },
+    {
+      "id": "no uncaught JS errors",
+      "actual": []
+    }
+  ],
+  "resourceCount": 21
+}

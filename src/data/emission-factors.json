@@ -1,0 +1,159 @@
+[
+  {
+    "id": "id-grid-national",
+    "category": "electricity",
+    "label": "PLN · acuan nasional",
+    "value": 0.79,
+    "unit": "kWh",
+    "geography": "Indonesia",
+    "year": 2026,
+    "sourceTitle": "Pokja Kalkulator Hijau · Materi sosialisasi V2",
+    "sourceUrl": "https://www.bi.go.id/id/fungsi-utama/stabilitas-sistem-keuangan/Keuangan-Hijau/Documents/Materi_Sosialisasi-Kalkulator_Hijau.pdf",
+    "page": "Hlm. 20 dan 42, Lampiran 1, baris 1",
+    "scope": "Emisi tidak langsung pembelian listrik PLN menurut metode Scope 2 Pokja.",
+    "gasBasis": "CO2e",
+    "assumptions": [
+      "Tahun 2026 adalah edisi pedoman. Gunakan untuk listrik jaringan PLN.",
+      "Faktor baku nasional menyederhanakan perbedaan jaringan dan waktu pemakaian."
+    ],
+    "verified": true,
+    "verifiedOn": "2026-11-26"
+  },
+  {
+    "id": "id-grid-jamali",
+    "category": "electricity",
+    "label": "Jawa Timur · jaringan Jamali (CO₂)",
+    "value": 0.87,
+    "unit": "kWh",
+    "geography": "Jaringan Jamali, Jawa Timur",
+    "year": 2019,
+    "sourceTitle": "Ditjen Ketenagalistrikan ESDM · Faktor emisi GRK sistem ketenagalistrikan 2019",
+    "sourceUrl": "https://gatrik.esdm.go.id/gatrik/gatrik-api/storage/migrasi/download_index/files/96d7c-nilai-fe-grk-sistem-ketenagalistrikan-tahun-2019.pdf",
+    "page": "Baris 38 Jamali, CM ex-post 50% OM + 50% BM",
+    "scope": "Proksi historis listrik jaringan. Combined margin mencerminkan gabungan pembangkit yang beroperasi dan yang baru dibangun.",
+    "gasBasis": "CO2",
+    "assumptions": [
+      "Dipilih sesuai metode spasial Pokja V2, hlm. 20. Basis gas mengikuti tabel primer ESDM.",
+      "0,87 ton CO₂/MWh setara 0,87 kg CO₂/kWh. Hasil regional muncul sebagai subtotal CO₂ tersendiri."
+    ],
+    "verified": true,
+    "verifiedOn": "2026-11-26"
+  },
+  {
+    "id": "id-motor-ron92",
+    "category": "transport",
+    "label": "Sepeda motor · bensin RON 92",
+    "value": 0.082,
+    "unit": "vehicle-km",
+    "geography": "Indonesia",
+    "year": 2026,
+    "sourceTitle": "Pokja Kalkulator Hijau · Materi sosialisasi V2",
+    "sourceUrl": "https://www.bi.go.id/id/fungsi-utama/stabilitas-sistem-keuangan/Keuangan-Hijau/Documents/Materi_Sosialisasi-Kalkulator_Hijau.pdf",
+    "page": "Mesin bakar bergerak P.3, kolom RON 92. Cek silang hlm. 35.",
+    "scope": "Pembakaran BBM saat kendaraan digunakan. Rantai pasok bahan bakar dan pembuatan kendaraan di luar cakupan.",
+    "gasBasis": "CO2e",
+    "assumptions": [
+      "Efisiensi standar 28 km/liter. Bagi emisi per jumlah orang di kendaraan, termasuk pengemudi."
+    ],
+    "verified": true,
+    "verifiedOn": "2026-11-26"
+  },
+  {
+    "id": "id-sedan-ron92",
+    "category": "transport",
+    "label": "Mobil sedan · bensin RON 92",
+    "value": 0.235,
+    "unit": "vehicle-km",
+    "geography": "Indonesia",
+    "year": 2026,
+    "sourceTitle": "Pokja Kalkulator Hijau · Materi sosialisasi V2",
+    "sourceUrl": "https://www.bi.go.id/id/fungsi-utama/stabilitas-sistem-keuangan/Keuangan-Hijau/Documents/Materi_Sosialisasi-Kalkulator_Hijau.pdf",
+    "page": "Mesin bakar bergerak P.3, kolom RON 92. Cek silang hlm. 35.",
+    "scope": "Pembakaran BBM saat kendaraan digunakan. Rantai pasok bahan bakar dan pembuatan kendaraan di luar cakupan.",
+    "gasBasis": "CO2e",
+    "assumptions": [
+      "Efisiensi standar 9,8 km/liter. Bagi emisi per jumlah orang di kendaraan, termasuk pengemudi."
+    ],
+    "verified": true,
+    "verifiedOn": "2026-11-26"
+  },
+  {
+    "id": "id-rail-economy",
+    "category": "transport",
+    "label": "Kereta KAI · kelas ekonomi",
+    "value": 0.0129,
+    "unit": "passenger-km",
+    "geography": "Indonesia, KAI",
+    "year": 2025,
+    "sourceTitle": "Pokja Kalkulator Hijau · Materi sosialisasi V2",
+    "sourceUrl": "https://www.bi.go.id/id/fungsi-utama/stabilitas-sistem-keuangan/Keuangan-Hijau/Documents/Materi_Sosialisasi-Kalkulator_Hijau.pdf",
+    "page": "Hlm. 24, tabel pilihan kelas kereta api, baris Ekonomi. Sumber KAI 2025.",
+    "scope": "Emisi perjalanan per penumpang-km, kelas ekonomi KAI yang dicantumkan Pokja.",
+    "gasBasis": "CO2e",
+    "assumptions": [
+      "Gunakan untuk KA ekonomi yang sesuai. Faktor sudah dialokasikan per penumpang."
+    ],
+    "verified": true,
+    "verifiedOn": "2026-11-26"
+  },
+  {
+    "id": "uk-local-bus",
+    "category": "transport",
+    "label": "Bus lokal · proksi Britania Raya",
+    "value": 0.10151,
+    "unit": "passenger-km",
+    "geography": "Britania Raya",
+    "year": 2026,
+    "sourceTitle": "DESNZ · Government GHG Conversion Factors 2026",
+    "sourceUrl": "https://assets.publishing.service.gov.uk/media/6a2940543b15d05a7ce3202e/2026-GHG-conversion-factors-methodology-report.pdf",
+    "page": "Bab 5, tabel 23, Average local bus, kolom Total",
+    "scope": "Emisi operasional bus lokal dalam tabel perjalanan. Produksi BBM hulu dan pembuatan kendaraan di luar cakupan.",
+    "gasBasis": "CO2e",
+    "assumptions": [
+      "Proksi luar negeri untuk eksplorasi. Armada serta keterisian aktual di Indonesia dapat berbeda.",
+      "Faktor telah memakai okupansi rata-rata 13,62 orang."
+    ],
+    "verified": true,
+    "verifiedOn": "2026-11-26"
+  },
+  {
+    "id": "world-rice",
+    "category": "food",
+    "label": "Beras · berat sebelum dimasak",
+    "value": 4.45,
+    "unit": "kg",
+    "geography": "Rata-rata global",
+    "year": 2010,
+    "sourceTitle": "Poore & Nemecek (2018), diolah Our World in Data",
+    "sourceUrl": "https://ourworldindata.org/grapher/ghg-per-kg-poore",
+    "page": "Tabel Greenhouse gas emissions per kilogram of food product, baris Rice",
+    "scope": "Penilaian daur hidup dari perubahan penggunaan lahan dan produksi hingga ritel. Tahap di rumah dikecualikan.",
+    "gasBasis": "CO2e",
+    "assumptions": [
+      "2010 adalah tahun referensi dataset, studi diterbitkan 2018. CO₂e memakai horizon 100 tahun.",
+      "Gunakan berat produk di ritel. Variasi produsen dan daerah asal memengaruhi hasil."
+    ],
+    "verified": true,
+    "verifiedOn": "2026-11-26"
+  },
+  {
+    "id": "world-tofu",
+    "category": "food",
+    "label": "Tahu · berat produk",
+    "value": 3.16,
+    "unit": "kg",
+    "geography": "Rata-rata global",
+    "year": 2010,
+    "sourceTitle": "Poore & Nemecek (2018), diolah Our World in Data",
+    "sourceUrl": "https://ourworldindata.org/grapher/ghg-per-kg-poore",
+    "page": "Tabel Greenhouse gas emissions per kilogram of food product, baris Tofu",
+    "scope": "Penilaian daur hidup dari perubahan penggunaan lahan dan produksi hingga ritel. Tahap di rumah dikecualikan.",
+    "gasBasis": "CO2e",
+    "assumptions": [
+      "2010 adalah tahun referensi dataset, studi diterbitkan 2018. CO₂e memakai horizon 100 tahun.",
+      "Gunakan berat produk di ritel. Variasi produsen dan daerah asal memengaruhi hasil."
+    ],
+    "verified": true,
+    "verifiedOn": "2026-11-26"
+  }
+]
